@@ -1,0 +1,4 @@
+inventory\dao\DBConnection.class
+inventory\model\Product.class
+inventory\dao\ProductDAO.class
+inventory\main\Main.class
